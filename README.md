@@ -119,76 +119,6 @@ spam_email_detection/
 └── README.md
 ```
 
-## 💻 Installation & Local Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/JosephBotros47/spam_email_detection.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd spam_email_detection
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the Application
-
-```bash
-streamlit run app.py
-```
-
-The application will automatically open in your browser.
-
-## 🌐 Deployment – Streamlit Community Cloud
-
-This project can be deployed using Streamlit Community Cloud.
-
-### Deployment Steps
-
-1. Open [Streamlit Community Cloud](https://share.streamlit.io/).
-2. Sign in using your GitHub account.
-3. Click **Create App**.
-4. Select the repository:
-
-   `JosephBotros47/spam_email_detection`
-
-5. Select the branch:
-
-   `main`
-
-6. Set the main file path:
-
-   `app.py`
-
-7. Click **Deploy**.
-
-After deployment, Streamlit will generate a public URL for the application.
-
-**Important:** Make sure that `spam_pipeline.pkl` and `requirements.txt` are available in the repository before deployment.
-
-## 📦 Saved Model
-
-The project uses:
-
-```text
-spam_pipeline.pkl
-```
-
-This file contains the complete trained Machine Learning pipeline, including:
-
-- TF-IDF Vectorizer.
-- Logistic Regression Classifier.
-
-The saved pipeline allows the application to classify new email messages without retraining the model every time it runs.
-
 ## 🖥️ Web Application
 
 The Streamlit application provides:
@@ -208,6 +138,8 @@ The Streamlit application provides:
 - View spam and normal email counts.
 - Explore the dataset distribution.
 - Preview sample email records.
+
+Press to use the app : [Web app](https://github.com/JosephBotros47)
 
 ## 🎯 Project Objectives
 
