@@ -2,10 +2,6 @@
 ### AI-Powered Email Classification Using Machine Learning & NLP
 
 <p align="center">
-  <img src="count_spam.png" alt="Spam Email Distribution" width="650">
-</p>
-
-<p align="center">
   <b>A Machine Learning project that automatically detects spam emails using TF-IDF and Logistic Regression, with an interactive Streamlit web application.</b>
 </p>
 
@@ -139,7 +135,7 @@ The Streamlit application provides:
 - Explore the dataset distribution.
 - Preview sample email records.
 
-Press to use the app : [Web app](https://github.com/JosephBotros47)
+Press to use the app : [Web app](https://josephbotros47-igjbs5emw94rywntvruwk6.streamlit.app/)
 
 ## 🎯 Project Objectives
 
